@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Scarlet 💛</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff6e5);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* ANIMACIÓN ENTRADA */
+    body {
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* CORAZONES FLOTANDO */
+    .heart {
+      position: fixed;
+      color: rgba(255, 105, 180, 0.3);
+      font-size: 20px;
+      animation: float 10s linear infinite;
+    }
+
+    @keyframes float {
+      from { transform: translateY(100vh); }
+      to { transform: translateY(-10vh); }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 48px;
+      color: #ff4d88;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 18px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      opacity: 0.8;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 25px;
+      padding: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: 0.4s;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    iframe {
+      width: 100%;
+      height: 180px;
+      border-radius: 15px;
+      border: none;
+      margin-bottom: 10px;
+    }
+
+    .card h2 {
+      color: #ff4d88;
+      font-size: 18px;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: linear-gradient(135deg, #ff4d88, #ff7aa2);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      text-decoration: none;
+    }
+
+    section {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .final {
+      font-family: 'Dancing Script', cursive;
+      font-size: 28px;
+      color: #ff4d88;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    img {
+      margin-top: 20px;
+      width: 200px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- CORAZONES -->
+<script>
+  for (let i = 0; i < 20; i++) {
+    let heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+    heart.innerHTML = '💖';
+    document.body.appendChild(heart);
+  }
+</script>
+
+<header>
+  <h1>Para mi princesita hermosa 💛</h1>
+  <p>
+    Amor, tal como lo dije la otra vez, 
+ aquí una recopilación de todas aquellas hermosas paginas.
+ Todo esto no son solo sonn eso,
+    son pedacitos de lo que siento por ti mi princesita hermosa,
+    Cada detalle aquí tiene tu nombre,
+    cada cosa fue hecha pensando en tu sonrisa.
+  </p>
+</header>
+
+<section>
+  <h2>🌸 Nuestra Galería 🌸</h2>
+</section>
+
+<div class="container">
+
+  <div class="card"><iframe src="https://jordyvera.github.io/-MI-PAGINA-WEB/"></iframe><h2>Para Scarlet</h2><a href="https://jordyvera.github.io/-MI-PAGINA-WEB/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/noabrirxd/"></iframe><h2>Flor amarilla 1</h2><a href="https://jordyvera.github.io/noabrirxd/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/poema/"></iframe><h2>Poema 💌</h2><a href="https://jordyvera.github.io/poema/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/coraz-n/"></iframe><h2>Heart ❤️</h2><a href="https://jordyvera.github.io/coraz-n/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/atardecer/"></iframe><h2>Atardecer</h2><a href="https://jordyvera.github.io/atardecer/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/aniversario/"></iframe><h2>Aniversario</h2><a href="https://jordyvera.github.io/aniversario/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/valentin/"></iframe><h2>San Valentín</h2><a href="https://jordyvera.github.io/valentin/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://www.canva.com/design/DAHA9m6rFDk/DbXM54a_U0HQVwDJJk_MUQ/view"></iframe><h2>Valentín Card</h2><a href="https://www.canva.com/design/DAHA9m6rFDk/DbXM54a_U0HQVwDJJk_MUQ/view" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/Quieres-ser-mi-san-valentin/"></iframe><h2>¿Quieres ser?</h2><a href="https://jordyvera.github.io/Quieres-ser-mi-san-valentin/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/carta/"></iframe><h2>Carta</h2><a href="https://jordyvera.github.io/carta/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/wall-e/"></iframe><h2>Wall-Eva</h2><a href="https://jordyvera.github.io/wall-e/" target="_blank">Ver ✨</a></div>
+
+  <div class="card"><iframe src="https://jordyvera.github.io/Para-mi-hermosa/"></iframe><h2>Flor amarilla 2</h2><a href="https://jordyvera.github.io/Para-mi-hermosa/" target="_blank">Ver ✨</a></div>
+
+</div>
+
+<section>
+  <p class="final">
+    Y si algún día dudas, vuelve aquí amor
+    porque todo esto existe por ti, 
+   todo este hermoso mundo y sobre el cómo tambien
+  amor, puedo demostratre mi amor en este ámbito, en estos codigos, etiquetas y programas.
+Mi estrellita bella🌷⭐
+    
+  </p>
+
+ <img src="jotaese.jpeg" alt="los dos" width="600" height="400" style="max-width: 100%; height: auto;">
+     
+</section>
+
+<footer>
+  Hecho con amor infinito 💛
+</footer>
+
+</body>
+</html>
